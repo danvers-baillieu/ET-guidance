@@ -1,0 +1,10 @@
+{
+  "name": "employment-tribunal-ai-guidance",
+  "displayName": "Employment Tribunal AI Guidance (England and Wales)",
+  "version": "1.0.0",
+  "description": "Unofficial skill that makes Claude follow the judiciary's December 2026 guidance on using AI in Employment Tribunal proceedings in England and Wales: sourced answers, no invented authorities, witness statements in the witness's own words, length limits and a pre-sending checklist.",
+  "author": {
+    "name": "employment-tribunal-ai-guidance contributors"
+  },
+  "license": "CC0-1.0"
+}

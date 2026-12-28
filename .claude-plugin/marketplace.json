@@ -1,0 +1,14 @@
+{
+  "name": "et-ai-guidance",
+  "description": "Unofficial skill applying the judiciary's guidance on using AI in Employment Tribunal proceedings (England and Wales)",
+  "owner": {
+    "name": "employment-tribunal-ai-guidance contributors"
+  },
+  "plugins": [
+    {
+      "name": "employment-tribunal-ai-guidance",
+      "source": "./",
+      "description": "Makes Claude follow the judiciary's December 2026 guidance on using AI in Employment Tribunal proceedings in England and Wales"
+    }
+  ]
+}
